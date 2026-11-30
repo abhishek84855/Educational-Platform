@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Node
+node_modules/
+frontend/dist/
+# Data (never commit the datasets or anything derived row-by-row from them)
+data/raw/
+data/interim/
+data/processed/
+data/splits/**/*.parquet
+evaluation/predictions/
+evaluation/profiles/
+# The final trained models (about 46 MB) ARE committed so that a clone can run without training.
+artifacts/trained_models/*.staging.*
+artifacts/checkpoints/
+artifacts/profiles/
+artifacts/versions/
+# Secrets, history database, logs, temporary files
+.env
+database/
+logs/
+*.db
+*.tmp
+*.lock
+.DS_Store
+research/*.pdf
+.claude/
+safeurl_src.zip
